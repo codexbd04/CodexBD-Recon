@@ -1,9 +1,3 @@
-
----
-
-## 3. `codexbd.py`
-
-```python
 #!/usr/bin/env python3
 import datetime
 import hashlib
@@ -582,7 +576,7 @@ def op_batch_ops():
 def op_history():
     ensure_storage()
     with open(HISTORY_FILE, encoding="utf-8") as f:
-        lines = [l.strip() for l in f if l.strip()]
+        lines = [line.strip() for line in f if line.strip()]
     print(f"\n{BOLD}{NEON_CYAN}History ({len(lines)}):{RESET}")
     for line in lines[-15:]:
         try:
