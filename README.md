@@ -21,4 +21,4 @@
 Paste and run this single command inside **Termux** to install and launch **CodexBD v2.1**:
 
 ```bash
-pkg update -y && pkg install -y python curl && curl -fsSL [https://raw.githubusercontent.com/codex-bd04/codexbd/main/codexbd.py](https://raw.githubusercontent.com/codex-bd04/codexbd/main/codexbd.py) -o ~/codexbd.py && chmod +x ~/codexbd.py && python3 ~/codexbd.py
+pkg update -y && pkg install -y python curl && curl -fsSL https://raw.githubusercontent.com/codex-bd04/codexbd/main/codexbd.py https://raw.githubusercontent.com/codex-bd04/codexbd/main/codexbd.py -o ~/codexbd.py && chmod +x ~/codexbd.py && python3 ~/codexbd.py
